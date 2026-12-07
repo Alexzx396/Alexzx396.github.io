@@ -13,6 +13,7 @@
 
 ## Qué incluye
 
+- **Mi software**: vitrina de agent-hub bajo «Sobre mí», con su página de producto en `software/agent-hub/` (descarga y guía de inicio).
 - **Servicios**: desarrollo web a medida, AgTech, IA generativa y automatización de procesos.
 - **Experiencia** en línea de tiempo, con acceso directo al detalle de cada proyecto.
 - **Referencias** de jefaturas; con dos o más, los testimonios se desplazan en bucle.
@@ -31,9 +32,11 @@ index.html          Página principal (todo el contenido, en español y en ingl�
 404.html            Página para direcciones que no existen
 css/style.css       Estilos
 js/main.js          Menú, idioma, filtros, ventana de proyectos y animaciones
+js/software.js      Páginas de producto: idioma, animaciones y descarga del último instalador
+software/           Páginas de producto (software/agent-hub/)
 marca/              Marca personal: favicon, íconos, imagen para redes y manifest
 cv/                 CV en PDF (español e inglés)
-img/                Capturas de proyectos (originales) y miniaturas livianas
+img/                Capturas de proyectos (originales) y miniaturas livianas (img/software/: capturas de los productos, con datos de prueba)
 img-marca/          Ilustración de la portada
 CNAME               Dominio personalizado para GitHub Pages
 ```

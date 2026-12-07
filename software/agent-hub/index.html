@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="agent-hub · Control center for your AI agents | Alex Arce">agent-hub · Centro de control para tus agentes de IA | Alex Arce</title>
+    <meta name="description" content="agent-hub es un centro de control de escritorio para Windows: ve en qué está cada agente de tu IA, cuándo te necesita y cuánto usa de tu plan. Gratis, y nada sale de tu PC." data-en-content="agent-hub is a desktop control center for Windows: see what each of your AI agents is doing, when it needs you and how much of your plan it uses. Free, and nothing leaves your PC.">
+    <link rel="canonical" href="https://alexarce.dev/software/agent-hub/">
+    <link rel="alternate" hreflang="es" href="https://alexarce.dev/software/agent-hub/">
+    <link rel="alternate" hreflang="en" href="https://alexarce.dev/software/agent-hub/?lang=en">
+    <link rel="alternate" hreflang="x-default" href="https://alexarce.dev/software/agent-hub/">
+    <meta name="theme-color" content="#0b1220">
+    <meta property="og:title" content="agent-hub · Centro de control para tus agentes de IA" data-en-content="agent-hub · Control center for your AI agents">
+    <meta property="og:description" content="Ve en qué está cada agente, cuándo te necesita y cuánto usa de tu plan. Para Windows, gratis." data-en-content="See what every agent is doing, when it needs you and how much of your plan it uses. For Windows, free.">
+    <meta property="og:url" content="https://alexarce.dev/software/agent-hub/">
+    <meta property="og:image" content="https://alexarce.dev/img/software/agent-hub/agentes.webp">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="alexarce.dev">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/marca/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/marca/favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="/marca/apple-touch-icon.png">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "agent-hub",
+        "operatingSystem": "Windows 10, Windows 11",
+        "applicationCategory": "DeveloperApplication",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "url": "https://alexarce.dev/software/agent-hub/",
+        "author": { "@type": "Person", "name": "Alex Arce Suarez", "url": "https://alexarce.dev/" }
+    }
+    </script>
+    <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/style.css?v=20261207">
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main" data-en="Skip to content">Saltar al contenido</a>
+
+<header class="site-header">
+    <nav class="container sw-nav" aria-label="Principal" data-en-aria-label="Main">
+        <a class="brand" href="/" aria-label="alexarce.dev, ir al portafolio" data-en-aria-label="alexarce.dev, go to the portfolio">
+            <svg class="brand-mark" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+                <rect width="64" height="64" rx="14" fill="#0f1729"/>
+                <path d="M17 51 L32 13 L47 51" fill="none" stroke="#3b82f6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M21 42 C24 34 34 31 44 33 C40 41 30 45 21 42 Z" fill="#4ade80"/>
+                <path d="M23 41 C30 39 36 36.5 41 34" fill="none" stroke="#0f1729" stroke-width="1.1" stroke-linecap="round"/>
+            </svg>
+            <span class="brand-name">alexarce<span>.dev</span></span>
+        </a>
+        <div class="sw-nav-links">
+            <a class="sw-back" href="/"><svg class="icon"><use href="#i-arrow"/></svg> <span data-en="Portfolio">Portafolio</span></a>
+            <div class="lang-switch" role="group" aria-label="Idioma" data-en-aria-label="Language">
+                <button type="button" data-lang="es" aria-pressed="true" aria-label="ES, español" lang="es">ES</button>
+                <button type="button" data-lang="en" aria-pressed="false" aria-label="EN, English" lang="en">EN</button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main id="main">
+    <!-- Portada -->
+    <section class="sw-hero">
+        <div class="container">
+            <img class="sw-hero-icon" src="/img/software/agent-hub/logo.svg" alt="" width="88" height="88">
+            <h1>agent-hub</h1>
+            <p class="sw-hero-lead" data-en="A desktop control center for your AI coding agents. See what each of your AI agents is doing, know when one needs you and how much of your plan they use, without jumping between terminals.">Un centro de control de escritorio para tus agentes de IA. Ve en qué está cada agente de tu IA, cuándo te necesita y cuánto usa de tu plan, sin saltar entre terminales.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" id="descargar" href="https://github.com/Alexzx396/agent-hub-releases/releases/latest" rel="noopener"><span data-en="Download for Windows">Descargar para Windows</span> <svg class="icon"><use href="#i-download"/></svg></a>
+                <a class="btn btn-ghost" href="#instalar"><span data-en="Getting started">Guía de inicio</span> <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
+            <p class="sw-meta"><span data-en="Free · Windows 10 and 11 (64-bit)">Gratis · Windows 10 y 11 (64 bits)</span><span id="version"></span></p>
+            <div class="sw-shot-wrap reveal">
+                <div class="sw-stage sw-stage--full">
+                    <div class="sw-window">
+                        <div class="sw-window-bar" aria-hidden="true"><i></i><i></i><i></i><span>agent-hub</span></div>
+                        <div class="sw-carrusel" role="region" aria-roledescription="carrusel" aria-label="Pantallas de agent-hub" data-en-aria-label="agent-hub screens">
+                            <figure class="sw-slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 de 3" data-en-aria-label="1 of 3">
+                                <img src="/img/software/agent-hub/agentes-1180.webp" srcset="/img/software/agent-hub/agentes-1180.webp 1180w, /img/software/agent-hub/agentes.webp 2360w" sizes="(max-width: 1180px) 100vw, 1000px" alt="Pantalla Agentes: cuatro agentes, uno esperando permiso, y el uso del plan arriba" data-en-alt="Agents screen: four agents, one waiting for permission, and plan usage at the top" width="2360" height="1320">
+                            </figure>
+                            <figure class="sw-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 3" data-en-aria-label="2 of 3" aria-hidden="true">
+                                <img src="/img/software/agent-hub/detalle-1180.webp" srcset="/img/software/agent-hub/detalle-1180.webp 1180w, /img/software/agent-hub/detalle.webp 2360w" sizes="(max-width: 1180px) 100vw, 1000px" alt="Detalle del agente api-pagos, que pide permiso para usar Bash, con los botones Pausar y Detener" data-en-alt="Detail of the api-pagos agent asking for permission to use Bash, with Pause and Stop buttons" width="2360" height="1320" loading="lazy">
+                            </figure>
+                            <figure class="sw-slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 3" data-en-aria-label="3 of 3" aria-hidden="true">
+                                <img src="/img/software/agent-hub/automatizacion-1180.webp" srcset="/img/software/agent-hub/automatizacion-1180.webp 1180w, /img/software/agent-hub/automatizacion.webp 2360w" sizes="(max-width: 1180px) 100vw, 1000px" alt="Pantalla Automatización con reglas para permitir y rechazar comandos" data-en-alt="Automation screen with rules to allow and reject commands" width="2360" height="1320" loading="lazy">
+                            </figure>
+                        </div>
+                    </div>
+                    <div class="sw-float sw-float--need" aria-hidden="true">
+                        <span class="sw-dot sw-dot--naranja"></span>
+                        <span><strong data-en="api-pagos needs you">api-pagos te necesita</strong><small data-en="Asks permission to use Bash">Pide permiso para usar Bash</small></span>
+                    </div>
+                    <div class="sw-float sw-float--done" aria-hidden="true">
+                        <span class="sw-dot sw-dot--verde"></span>
+                        <span><strong data-en="app-movil is done">app-movil terminó</strong><small data-en="Ready for your review">Listo para tu revisión</small></span>
+                    </div>
+                    <div class="sw-phone" aria-hidden="true">
+                        <div class="sw-phone-screen">
+                            <span class="sw-phone-isla"></span>
+                            <span class="sw-phone-hora">9:41</span>
+                            <span class="sw-phone-fecha" data-en="Monday, December 7">lunes, 7 de diciembre</span>
+                            <div class="sw-noti">
+                                <span class="sw-noti-app"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>ntfy <i data-en="now">ahora</i></span>
+                                <strong data-en="🔒 Wants to run a command">🔒 Quiere ejecutar un comando</strong>
+                                <code>Bash: npm test</code>
+                                <small data-en="If you don't answer in 15 min, the question goes back to the PC.">Si no contestas en 15 min, la pregunta vuelve al PC.</small>
+                                <span class="sw-noti-botones"><b data-en="Allow">Permitir</b><b data-en="Reject">Rechazar</b></span>
+                            </div>
+                            <div class="sw-noti sw-noti--vieja">
+                                <span class="sw-noti-app"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 22a2.5 2.5 0 0 0 2.45-2h-4.9A2.5 2.5 0 0 0 12 22Zm7-6V11a7 7 0 0 0-5.5-6.84V3.5a1.5 1.5 0 0 0-3 0v.66A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>ntfy <i data-en="2 min ago">hace 2 min</i></span>
+                                <strong data-en="✅ An agent finished">✅ Un agente terminó</strong>
+                                <small data-en="Ready for what's next.">Está listo para lo siguiente.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sw-controles">
+                    <button type="button" class="sw-flecha" data-dir="-1" aria-label="Pantalla anterior" data-en-aria-label="Previous screen"><svg class="icon"><use href="#i-arrow"/></svg></button>
+                    <div class="sw-pie" aria-live="polite">
+                        <span class="is-active" data-en="Agents: all your agents and who needs you">Agentes: todos tus agentes y quién te necesita</span>
+                        <span data-en="Detail: watch its live activity, message it, pause or stop it">Detalle: ve su actividad en vivo, escríbele, pausa o detén</span>
+                        <span data-en="Automation: your own rules so you stop answering the same thing">Automatización: reglas tuyas para no responder lo de siempre</span>
+                    </div>
+                    <button type="button" class="sw-flecha" data-dir="1" aria-label="Pantalla siguiente" data-en-aria-label="Next screen"><svg class="icon"><use href="#i-arrow"/></svg></button>
+                </div>
+                <div class="sw-puntos">
+                            <button type="button" class="sw-punto is-active" aria-label="Ver pantalla 1" data-en-aria-label="Show screen 1" aria-current="true"></button>
+                            <button type="button" class="sw-punto" aria-label="Ver pantalla 2" data-en-aria-label="Show screen 2" aria-current="false"></button>
+                            <button type="button" class="sw-punto" aria-label="Ver pantalla 3" data-en-aria-label="Show screen 3" aria-current="false"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qué hace -->
+    <section class="section section-alt" id="que-hace">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="section-kicker" data-en="What it does">Qué hace</p>
+                <h2 data-en="Everything your agents do, in one window">Todo lo que hacen tus agentes, en una ventana</h2>
+                <p data-en="agent-hub connects to Claude Code through its official hooks. It doesn't replace your terminal or your editor: it watches them and tells you what matters.">agent-hub se conecta a Claude Code con sus hooks oficiales. No reemplaza tu terminal ni tu editor: los mira y te avisa lo que importa.</p>
+            </div>
+            <div class="sw-features">
+                <article class="sw-feature reveal">
+                    <h3 data-en="See every agent">Ve a cada agente</h3>
+                    <p data-en="Status, last action and project of every session, in the terminal or in VS Code.">Estado, última acción y proyecto de cada sesión, en la terminal o en VS Code.</p>
+                </article>
+                <article class="sw-feature reveal">
+                    <h3 data-en="Know when one needs you">Sabe cuándo te necesita</h3>
+                    <p data-en="A notice when an agent asks for permission or finishes, on Windows or on your phone, and you answer it right from there.">Un aviso cuando un agente pide permiso o termina, en Windows o en tu celular, y le respondes desde ahí mismo.</p>
+                </article>
+                <article class="sw-feature reveal">
+                    <h3 data-en="Your plan, in sight">Tu plan, a la vista</h3>
+                    <p data-en="The 5-hour and weekly usage of all your agents together, and what it goes into.">El uso de 5 horas y de la semana de todos tus agentes juntos, y en qué se va.</p>
+                </article>
+                <article class="sw-feature reveal">
+                    <h3 data-en="Conflicts and loops">Conflictos y loops</h3>
+                    <p data-en="It warns you when two agents touch the same file, when one gets stuck or repeats itself.">Te avisa cuando dos agentes tocan el mismo archivo, cuando uno se atasca o se repite.</p>
+                </article>
+                <article class="sw-feature reveal">
+                    <h3 data-en="Launch and coordinate">Lanza y coordina</h3>
+                    <p data-en="Start agents per project, with quotas and a queue so they don't step on each other.">Abre agentes por proyecto, con cupos y cola para que no se pisen.</p>
+                </article>
+                <article class="sw-feature reveal">
+                    <h3 data-en="Rules, not guesses">Reglas, no adivinanzas</h3>
+                    <p data-en="Automate the safe answers you always give, with your own rules and a log of everything.">Automatiza las respuestas seguras de siempre, con reglas tuyas y un registro de todo.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Automatización y privacidad -->
+    <section class="section" id="privacidad">
+        <div class="container sw-split">
+            <div class="reveal">
+                <p class="section-kicker" data-en="Privacy">Privacidad</p>
+                <h2 data-en="Nothing leaves your PC">Nada sale de tu PC</h2>
+                <p data-en="agent-hub runs on your computer and has no server. Your code and your conversations with the agents stay where they are.">agent-hub corre en tu computador y no tiene servidor. Tu código y tus conversaciones con los agentes se quedan donde están.</p>
+                <ul>
+                    <li data-en="The local service only listens on your PC (127.0.0.1).">El servicio local solo escucha en tu PC (127.0.0.1).</li>
+                    <li data-en="Transcripts are never sent anywhere.">Los transcripts nunca se envían a ningún lado.</li>
+                    <li data-en="Nothing is automated without a rule you wrote, and there is a pause button for everything.">Nada se automatiza sin una regla tuya, y hay un botón para pausarlo todo.</li>
+                    <li data-en="If agent-hub stops, Claude Code keeps working as always.">Si agent-hub se detiene, Claude Code sigue funcionando como siempre.</li>
+                </ul>
+            </div>
+            <figure class="sw-shot reveal">
+                <img src="/img/software/agent-hub/automatizacion-1180.webp" srcset="/img/software/agent-hub/automatizacion-1180.webp 1180w, /img/software/agent-hub/automatizacion.webp 2360w" sizes="(max-width: 860px) 100vw, 620px" alt="Pantalla Automatización de agent-hub con reglas para permitir y rechazar comandos" data-en-alt="agent-hub Automation screen with rules to allow and reject commands" width="2360" height="1320" loading="lazy">
+            </figure>
+        </div>
+    </section>
+
+    <!-- Guía de inicio -->
+    <section class="section section-alt" id="instalar">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="section-kicker" data-en="Getting started">Guía de inicio</p>
+                <h2 data-en="Up and running in five minutes">Funcionando en cinco minutos</h2>
+            </div>
+            <ol class="sw-steps">
+                <li class="reveal">
+                    <h3 data-en="Download the installer">Descarga el instalador</h3>
+                    <p data-en-html="Use the <strong>Download for Windows</strong> button. It is a single file of about 27 MB.">Usa el botón <strong>Descargar para Windows</strong>. Es un solo archivo de unos 27 MB.</p>
+                </li>
+                <li class="reveal">
+                    <h3 data-en="Open it, even if Windows warns you">Ábrelo, aunque Windows avise</h3>
+                    <p data-en-html="The installer is not signed yet, so Windows SmartScreen may show «Windows protected your PC». Click <strong>More info</strong> and then <strong>Run anyway</strong>. It installs for your user only, without administrator permissions.">El instalador todavía no está firmado, así que SmartScreen puede mostrar «Windows protegió tu PC». Pulsa <strong>Más información</strong> y luego <strong>Ejecutar de todas formas</strong>. Se instala solo para tu usuario, sin permisos de administrador.</p>
+                </li>
+                <li class="reveal">
+                    <h3 data-en="Follow the assistant">Sigue el asistente</h3>
+                    <p data-en="The first time, agent-hub detects your tools and asks which folders to connect (or all of them). It adds its hooks to Claude Code with your OK and only acts on the folders you chose.">La primera vez, agent-hub detecta tus herramientas y te pregunta qué carpetas conectar (o todas). Agrega sus hooks a Claude Code con tu OK y solo actúa en las carpetas que elegiste.</p>
+                </li>
+                <li class="reveal">
+                    <h3 data-en="Use Claude Code as always">Usa Claude Code como siempre</h3>
+                    <p data-en-html="Open <code>claude</code> in a connected folder, in the terminal or in VS Code. The agent shows up in agent-hub by itself. Closing the window keeps it next to the clock.">Abre <code>claude</code> en una carpeta conectada, en la terminal o en VS Code. El agente aparece solo en agent-hub. Al cerrar la ventana, queda junto al reloj.</p>
+                </li>
+            </ol>
+            <ul class="sw-req reveal">
+                <li><strong data-en="System">Sistema</strong><span data-en="Windows 10 or 11, 64-bit">Windows 10 u 11, de 64 bits</span></li>
+                <li><strong data-en="Agents">Agentes</strong><span data-en="Claude Code installed (Codex and Gemini later)">Claude Code instalado (Codex y Gemini, más adelante)</span></li>
+                <li><strong data-en="Updates">Actualizaciones</strong><span data-en="Automatic, from the app itself">Automáticas, desde la misma app</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="section" id="preguntas">
+        <div class="container">
+            <div class="section-head reveal">
+                <p class="section-kicker" data-en="FAQ">Preguntas frecuentes</p>
+                <h2 data-en="Before you install">Antes de instalar</h2>
+            </div>
+            <div class="sw-faq reveal">
+                <details>
+                    <summary data-en="Does it cost anything?">¿Cuesta algo?</summary>
+                    <p data-en="No. agent-hub is free. Seeing, being notified and controlling your agents will always be free.">No. agent-hub es gratis. Ver, recibir avisos y controlar a tus agentes va a ser siempre gratis.</p>
+                </details>
+                <details>
+                    <summary data-en="Can it break my Claude Code?">¿Puede romper mi Claude Code?</summary>
+                    <p data-en="It's designed not to: if agent-hub is closed or fails, its hook steps aside in milliseconds and Claude Code behaves as if it weren't there.">Está hecho para que no: si agent-hub está cerrado o falla, su hook se hace a un lado en milisegundos y Claude Code se comporta como si no estuviera.</p>
+                </details>
+                <details>
+                    <summary data-en="How do I uninstall it?">¿Cómo lo desinstalo?</summary>
+                    <p data-en-html="First, in agent-hub's <strong>Settings</strong>, use <strong>Undo connection</strong> so it removes its hooks from Claude Code. Then uninstall it from <strong>Settings → Apps</strong> in Windows.">Primero, en <strong>Configuración</strong> de agent-hub, usa <strong>Deshacer conexión</strong> para que quite sus hooks de Claude Code. Después lo desinstalas desde <strong>Configuración → Aplicaciones</strong> de Windows.</p>
+                </details>
+                <details>
+                    <summary data-en="Does it work with other agents?">¿Funciona con otros agentes?</summary>
+                    <p data-en="Today with Claude Code (terminal and VS Code). Codex and Gemini CLI are next.">Hoy con Claude Code (terminal y VS Code). Codex y Gemini CLI vienen después.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p><span data-en="Made by">Hecho por</span> <a href="/">Alex Arce Suarez</a> · Santiago, Chile</p>
+        <a class="back-to-top" href="#main" aria-label="Volver arriba" data-en-aria-label="Back to top"><svg class="icon"><use href="#i-up"/></svg></a>
+    </div>
+</footer>
+
+<script src="/js/software.js?v=20261207"></script>
+</body>
+</html>
