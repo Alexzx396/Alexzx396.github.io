@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-en="agent-hub · Control center for your AI agents | Alex Arce">agent-hub · Centro de control para tus agentes de IA | Alex Arce</title>
-    <meta name="description" content="agent-hub es un centro de control de escritorio para Windows: ve en qué está cada agente de Claude Code, cuándo te necesita y cuánto usa de tu plan. Gratis, y nada sale de tu PC." data-en-content="agent-hub is a desktop control center for Windows: see what every Claude Code agent is doing, when it needs you and how much of your plan it uses. Free, and nothing leaves your PC.">
+    <meta name="description" content="agent-hub es un centro de control de escritorio para Windows: ve en qué está cada agente de tu IA, cuándo te necesita y cuánto usa de tu plan. Gratis, y nada sale de tu PC." data-en-content="agent-hub is a desktop control center for Windows: see what each of your AI agents is doing, when it needs you and how much of your plan it uses. Free, and nothing leaves your PC.">
     <link rel="canonical" href="https://alexarce.dev/software/agent-hub/">
     <link rel="alternate" hreflang="es" href="https://alexarce.dev/software/agent-hub/">
     <link rel="alternate" hreflang="en" href="https://alexarce.dev/software/agent-hub/?lang=en">
@@ -72,7 +72,7 @@
         <div class="container">
             <img class="sw-hero-icon" src="/img/software/agent-hub/logo.svg" alt="" width="88" height="88">
             <h1>agent-hub</h1>
-            <p class="sw-hero-lead" data-en="A desktop control center for your AI coding agents. See what every Claude Code agent is doing, know when one needs you and how much of your plan they use, without jumping between terminals.">Un centro de control de escritorio para tus agentes de IA. Ve en qué está cada agente de Claude Code, cuándo te necesita y cuánto usa de tu plan, sin saltar entre terminales.</p>
+            <p class="sw-hero-lead" data-en="A desktop control center for your AI coding agents. See what each of your AI agents is doing, know when one needs you and how much of your plan they use, without jumping between terminals.">Un centro de control de escritorio para tus agentes de IA. Ve en qué está cada agente de tu IA, cuándo te necesita y cuánto usa de tu plan, sin saltar entre terminales.</p>
             <div class="hero-actions">
                 <a class="btn btn-primary" id="descargar" href="https://github.com/Alexzx396/agent-hub-releases/releases/latest" rel="noopener"><span data-en="Download for Windows">Descargar para Windows</span> <svg class="icon"><use href="#i-download"/></svg></a>
                 <a class="btn btn-ghost" href="#instalar"><span data-en="Getting started">Guía de inicio</span> <svg class="icon"><use href="#i-arrow"/></svg></a>
@@ -82,7 +82,17 @@
                 <div class="sw-stage sw-stage--full">
                     <div class="sw-window">
                         <div class="sw-window-bar" aria-hidden="true"><i></i><i></i><i></i><span>agent-hub</span></div>
-                        <img src="/img/software/agent-hub/agentes.webp" srcset="/img/software/agent-hub/agentes-720.webp 720w, /img/software/agent-hub/agentes.webp 1600w" sizes="(max-width: 1180px) 100vw, 1000px" alt="Pantalla Agentes de agent-hub: cuatro agentes, uno de ellos esperando permiso, y el uso del plan arriba" data-en-alt="agent-hub Agents screen: four agents, one waiting for permission, and plan usage at the top" width="1600" height="965">
+                        <div class="sw-carrusel" role="region" aria-roledescription="carrusel" aria-label="Pantallas de agent-hub" data-en-aria-label="agent-hub screens">
+                            <figure class="sw-slide is-active" role="group" aria-roledescription="diapositiva" aria-label="1 de 3" data-en-aria-label="1 of 3">
+                                <img src="/img/software/agent-hub/agentes-1180.webp" srcset="/img/software/agent-hub/agentes-1180.webp 1180w, /img/software/agent-hub/agentes.webp 2360w" sizes="(max-width: 1180px) 100vw, 1000px" alt="Pantalla Agentes: cuatro agentes, uno esperando permiso, y el uso del plan arriba" data-en-alt="Agents screen: four agents, one waiting for permission, and plan usage at the top" width="2360" height="1320">
+                            </figure>
+                            <figure class="sw-slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 3" data-en-aria-label="2 of 3" aria-hidden="true">
+                                <img src="/img/software/agent-hub/detalle-1180.webp" srcset="/img/software/agent-hub/detalle-1180.webp 1180w, /img/software/agent-hub/detalle.webp 2360w" sizes="(max-width: 1180px) 100vw, 1000px" alt="Detalle del agente api-pagos, que pide permiso para usar Bash, con los botones Pausar y Detener" data-en-alt="Detail of the api-pagos agent asking for permission to use Bash, with Pause and Stop buttons" width="2360" height="1320" loading="lazy">
+                            </figure>
+                            <figure class="sw-slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 3" data-en-aria-label="3 of 3" aria-hidden="true">
+                                <img src="/img/software/agent-hub/automatizacion-1180.webp" srcset="/img/software/agent-hub/automatizacion-1180.webp 1180w, /img/software/agent-hub/automatizacion.webp 2360w" sizes="(max-width: 1180px) 100vw, 1000px" alt="Pantalla Automatización con reglas para permitir y rechazar comandos" data-en-alt="Automation screen with rules to allow and reject commands" width="2360" height="1320" loading="lazy">
+                            </figure>
+                        </div>
                     </div>
                     <div class="sw-float sw-float--need" aria-hidden="true">
                         <span class="sw-dot sw-dot--naranja"></span>
@@ -97,6 +107,20 @@
                         <b>38 %</b>
                         <span class="sw-float-bar"><i></i></span>
                     </div>
+                </div>
+                <div class="sw-controles">
+                    <button type="button" class="sw-flecha" data-dir="-1" aria-label="Pantalla anterior" data-en-aria-label="Previous screen"><svg class="icon"><use href="#i-arrow"/></svg></button>
+                    <div class="sw-pie" aria-live="polite">
+                        <span class="is-active" data-en="Agents: all your agents and who needs you">Agentes: todos tus agentes y quién te necesita</span>
+                        <span data-en="Detail: watch its live activity, message it, pause or stop it">Detalle: ve su actividad en vivo, escríbele, pausa o detén</span>
+                        <span data-en="Automation: your own rules so you stop answering the same thing">Automatización: reglas tuyas para no responder lo de siempre</span>
+                    </div>
+                    <button type="button" class="sw-flecha" data-dir="1" aria-label="Pantalla siguiente" data-en-aria-label="Next screen"><svg class="icon"><use href="#i-arrow"/></svg></button>
+                </div>
+                <div class="sw-puntos">
+                            <button type="button" class="sw-punto is-active" aria-label="Ver pantalla 1" data-en-aria-label="Show screen 1" aria-current="true"></button>
+                            <button type="button" class="sw-punto" aria-label="Ver pantalla 2" data-en-aria-label="Show screen 2" aria-current="false"></button>
+                            <button type="button" class="sw-punto" aria-label="Ver pantalla 3" data-en-aria-label="Show screen 3" aria-current="false"></button>
                 </div>
             </div>
         </div>
@@ -154,7 +178,7 @@
                 </ul>
             </div>
             <figure class="sw-shot reveal">
-                <img src="/img/software/agent-hub/automatizacion-720.webp" srcset="/img/software/agent-hub/automatizacion-720.webp 720w, /img/software/agent-hub/automatizacion.webp 1600w" sizes="(max-width: 860px) 100vw, 620px" alt="Pantalla Automatización de agent-hub con reglas para permitir y rechazar comandos" data-en-alt="agent-hub Automation screen with rules to allow and reject commands" width="720" height="434" loading="lazy">
+                <img src="/img/software/agent-hub/automatizacion-1180.webp" srcset="/img/software/agent-hub/automatizacion-1180.webp 1180w, /img/software/agent-hub/automatizacion.webp 2360w" sizes="(max-width: 860px) 100vw, 620px" alt="Pantalla Automatización de agent-hub con reglas para permitir y rechazar comandos" data-en-alt="agent-hub Automation screen with rules to allow and reject commands" width="2360" height="1320" loading="lazy">
             </figure>
         </div>
     </section>

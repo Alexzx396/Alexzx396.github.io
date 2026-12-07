@@ -90,6 +90,55 @@ document.addEventListener("DOMContentLoaded", function () {
       .catch(() => {});
   }
 
+  // Carrusel de pantallas: pasa solo cada 6 s (salvo con movimiento reducido), se detiene con el
+  // mouse encima o con el foco dentro, y responde a flechas, puntos, teclado y deslizar.
+  const carrusel = $(".sw-carrusel");
+  if (carrusel) {
+    const slides = $$(".sw-slide", carrusel);
+    const pies = $$(".sw-pie span");
+    const puntos = $$(".sw-punto");
+    const zona = carrusel.closest(".sw-shot-wrap") || carrusel;
+    const quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let actual = 0;
+    let timer = null;
+    const ir = (i) => {
+      actual = (i + slides.length) % slides.length;
+      slides.forEach((s, k) => {
+        s.classList.toggle("is-active", k === actual);
+        s.setAttribute("aria-hidden", String(k !== actual));
+        if (k === actual) $("img", s).loading = "eager";
+      });
+      pies.forEach((p, k) => p.classList.toggle("is-active", k === actual));
+      puntos.forEach((p, k) => {
+        p.classList.toggle("is-active", k === actual);
+        p.setAttribute("aria-current", String(k === actual));
+      });
+    };
+    const parar = () => { clearInterval(timer); timer = null; };
+    const seguir = () => { if (!quieto && !timer) timer = setInterval(() => ir(actual + 1), 6000); };
+    $$(".sw-flecha").forEach((b) => b.addEventListener("click", () => { ir(actual + Number(b.dataset.dir)); parar(); seguir(); }));
+    puntos.forEach((p, k) => p.addEventListener("click", () => { ir(k); parar(); seguir(); }));
+    zona.addEventListener("mouseenter", parar);
+    zona.addEventListener("mouseleave", seguir);
+    zona.addEventListener("focusin", parar);
+    zona.addEventListener("focusout", seguir);
+    zona.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") ir(actual - 1);
+      if (e.key === "ArrowRight") ir(actual + 1);
+    });
+    let x0 = null;
+    carrusel.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    carrusel.addEventListener("touchend", (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) { ir(actual + (dx < 0 ? 1 : -1)); parar(); seguir(); }
+      x0 = null;
+    });
+    // Precarga las otras pantallas cuando el navegador está libre.
+    setTimeout(() => slides.forEach((s) => ($("img", s).loading = "eager")), 2500);
+    seguir();
+  }
+
   // Idioma inicial: ?lang=, luego la elección guardada, luego el idioma del navegador.
   const fromUrl = new URLSearchParams(window.location.search).get("lang");
   let saved = null;
