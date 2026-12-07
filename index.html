@@ -45,7 +45,7 @@
     <!-- Fuentes alojadas en el sitio: se precarga la principal -->
     <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20261101">
+    <link rel="stylesheet" href="css/style.css?v=20261207">
     <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -173,6 +173,29 @@
                 <li><strong>8</strong><span data-en="Featured projects">Proyectos destacados</span></li>
                 <li><strong data-en="AI">IA</strong><span data-en="Master's in progress · University of Valencia">Máster en curso · Universidad de Valencia</span></li>
             </ul>
+        </div>
+
+        <!-- Software propio: vitrina que lleva a la página de cada producto -->
+        <div class="container">
+            <article class="software-showcase reveal" aria-labelledby="sw-agent-hub">
+                <div class="software-showcase-text">
+                    <p class="section-kicker" data-en="My software">Mi software</p>
+                    <div class="software-title">
+                        <img src="img/software/agent-hub/logo.svg" alt="" width="56" height="56" loading="lazy">
+                        <h3 id="sw-agent-hub">agent-hub</h3>
+                    </div>
+                    <p data-en="A desktop control center for your AI coding agents on Windows. See what every Claude Code agent is doing, know when one needs you and how much of your plan they use, all from one place.">Un centro de control de escritorio para tus agentes de IA en Windows. Ve en qué está cada agente de Claude Code, cuándo te necesita y cuánto usa de tu plan, todo desde un solo lugar.</p>
+                    <ul class="chips">
+                        <li>Windows</li><li>Claude Code</li><li data-en="Free">Gratis</li><li>Tauri</li><li>Rust</li><li>React</li>
+                    </ul>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="software/agent-hub/"><span data-en="View software">Ver software</span> <svg class="icon"><use href="#i-arrow"/></svg></a>
+                    </div>
+                </div>
+                <a class="software-showcase-shot" href="software/agent-hub/" tabindex="-1" aria-hidden="true">
+                    <img src="img/software/agent-hub/agentes-720.webp" srcset="img/software/agent-hub/agentes-720.webp 720w, img/software/agent-hub/agentes.webp 1600w" sizes="(max-width: 860px) 100vw, 560px" alt="" width="720" height="434" loading="lazy">
+                </a>
+            </article>
         </div>
     </section>
 
