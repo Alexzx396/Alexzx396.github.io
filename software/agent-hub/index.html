@@ -153,7 +153,7 @@
             <div class="sw-features">
                 <article class="sw-feature reveal">
                     <h3 data-en="See every agent">Ve a cada agente</h3>
-                    <p data-en="Status, last action and project of every session, in the terminal or in VS Code.">Estado, última acción y proyecto de cada sesión, en la terminal o en VS Code.</p>
+                    <p data-en="Status, last action and project of every session and its subagents, in the terminal or in VS Code.">Estado, última acción y proyecto de cada sesión y de sus subagentes, en la terminal o en VS Code.</p>
                 </article>
                 <article class="sw-feature reveal">
                     <h3 data-en="Know when one needs you">Sabe cuándo te necesita</h3>
@@ -165,7 +165,7 @@
                 </article>
                 <article class="sw-feature reveal">
                     <h3 data-en="Conflicts and loops">Conflictos y loops</h3>
-                    <p data-en="It warns you when two agents touch the same file, when one gets stuck or repeats itself.">Te avisa cuando dos agentes tocan el mismo archivo, cuando uno se atasca o se repite.</p>
+                    <p data-en="It warns you when two agents touch the same file, when one clashes with another branch or an open PR, and when one gets stuck or repeats itself.">Te avisa cuando dos agentes tocan el mismo archivo, cuando uno choca con otra rama o un PR abierto, y cuando uno se atasca o se repite.</p>
                 </article>
                 <article class="sw-feature reveal">
                     <h3 data-en="Launch and coordinate">Lanza y coordina</h3>
@@ -209,26 +209,27 @@
             </div>
             <ol class="sw-steps">
                 <li class="reveal">
-                    <h3 data-en="Install it from the Microsoft Store">Instálalo desde la Microsoft Store</h3>
-                    <p data-en-html="Use the <strong>Get it from Microsoft Store</strong> button and click <strong>Install</strong>. The app is signed by Microsoft, so Windows shows no warnings, and the Store keeps it up to date.">Usa el botón <strong>Instalar desde Microsoft Store</strong> y pulsa <strong>Instalar</strong>. La app va firmada por Microsoft, así que Windows no muestra avisos, y la Store la mantiene al día.</p>
-                </li>
-                <li class="reveal">
-                    <h3 data-en="Or use the .exe installer">O usa el instalador .exe</h3>
-                    <p data-en-html="<strong>Download installer (.exe)</strong> gets a single file of about 27 MB. It is not signed, so Windows SmartScreen may show «Windows protected your PC»: click <strong>More info</strong> and then <strong>Run anyway</strong>. It installs for your user only, without administrator permissions."><strong>Descargar instalador (.exe)</strong> baja un solo archivo de unos 27 MB. No va firmado, así que SmartScreen puede mostrar «Windows protegió tu PC»: pulsa <strong>Más información</strong> y luego <strong>Ejecutar de todas formas</strong>. Se instala solo para tu usuario, sin permisos de administrador.</p>
+                    <h3 data-en="Install it">Instálalo</h3>
+                    <p data-en-html="The easiest way is the <strong>Get it from Microsoft Store</strong> button: the app is signed by Microsoft, so Windows shows no warnings. If you'd rather not use the Store, <strong>Download installer (.exe)</strong> gets a single file of about 27 MB. It is not signed, so SmartScreen may show «Windows protected your PC»: click <strong>More info</strong> and then <strong>Run anyway</strong>. Either way it installs for your user only, without administrator permissions.">Lo más simple es el botón <strong>Instalar desde Microsoft Store</strong>: la app va firmada por Microsoft, así que Windows no muestra avisos. Si prefieres no usar la Store, <strong>Descargar instalador (.exe)</strong> baja un solo archivo de unos 27 MB. No va firmado, así que SmartScreen puede mostrar «Windows protegió tu PC»: pulsa <strong>Más información</strong> y luego <strong>Ejecutar de todas formas</strong>. De las dos formas se instala solo para tu usuario, sin permisos de administrador.</p>
                 </li>
                 <li class="reveal">
                     <h3 data-en="Follow the assistant">Sigue el asistente</h3>
-                    <p data-en="The first time, agent-hub detects your tools and asks which folders to connect (or all of them). It adds its hooks to Claude Code with your OK and only acts on the folders you chose.">La primera vez, agent-hub detecta tus herramientas y te pregunta qué carpetas conectar (o todas). Agrega sus hooks a Claude Code con tu OK y solo actúa en las carpetas que elegiste.</p>
+                    <p data-en="The first time, agent-hub detects your tools and asks which folders to connect (or all of them). It adds its hooks to Claude Code with your OK and only acts on the folders you chose. It speaks Spanish or English, following Windows, and you can change it in Settings.">La primera vez, agent-hub detecta tus herramientas y te pregunta qué carpetas conectar (o todas). Agrega sus hooks a Claude Code con tu OK y solo actúa en las carpetas que elegiste. Habla español o inglés, según tu Windows, y lo puedes cambiar en Configuración.</p>
                 </li>
                 <li class="reveal">
                     <h3 data-en="Use Claude Code as always">Usa Claude Code como siempre</h3>
-                    <p data-en-html="Open <code>claude</code> in a connected folder, in the terminal or in VS Code. The agent shows up in agent-hub by itself. Closing the window keeps it next to the clock.">Abre <code>claude</code> en una carpeta conectada, en la terminal o en VS Code. El agente aparece solo en agent-hub. Al cerrar la ventana, queda junto al reloj.</p>
+                    <p data-en-html="Open <code>claude</code> in a connected folder, in the terminal or in VS Code. The agent shows up in agent-hub by itself, with its subagents underneath. Closing the window keeps it next to the clock.">Abre <code>claude</code> en una carpeta conectada, en la terminal o en VS Code. El agente aparece solo en agent-hub, con sus subagentes debajo. Al cerrar la ventana, queda junto al reloj.</p>
+                </li>
+                <li class="reveal">
+                    <h3 data-en="Optional: connect GitHub">Opcional: conecta GitHub</h3>
+                    <p data-en="In Projects, link a repo or a GitHub board to see each task's step, the CI status and the open PRs that clash with what your agents are editing.">En Proyectos, enlaza un repo o un tablero de GitHub para ver en qué paso va cada tarea, el estado del CI y los PRs abiertos que chocan con lo que editan tus agentes.</p>
                 </li>
             </ol>
             <ul class="sw-req reveal">
                 <li><strong data-en="System">Sistema</strong><span data-en="Windows 10 or 11, 64-bit">Windows 10 u 11, de 64 bits</span></li>
                 <li><strong data-en="Agents">Agentes</strong><span data-en="Claude Code installed (Codex and Gemini later)">Claude Code instalado (Codex y Gemini, más adelante)</span></li>
-                <li><strong data-en="Updates">Actualizaciones</strong><span data-en="Automatic, from the app itself">Automáticas, desde la misma app</span></li>
+                <li><strong data-en="Language">Idioma</strong><span data-en="Spanish or English">Español o inglés</span></li>
+                <li><strong data-en="Updates">Actualizaciones</strong><span data-en="Automatic: the Store updates the Store version, and the .exe version updates itself">Automáticas: la versión de la Store la actualiza la Store, y la del .exe se actualiza sola</span></li>
             </ul>
         </div>
     </section>
