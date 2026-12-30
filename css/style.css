@@ -2568,6 +2568,112 @@ body.nav-open .site-header {
   }
 }
 
+/* Carrusel «Mi software»: los productos comparten la misma celda y se ve uno a la vez */
+.sw-vitrina {
+  margin-top: clamp(3rem, 7vw, 5rem);
+}
+
+.sw-vitrina-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.sw-vitrina-top .section-kicker {
+  margin: 0;
+}
+
+.sw-vitrina-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sw-vitrina-nav[hidden] {
+  display: none;
+}
+
+.sw-pestana {
+  min-height: 40px;
+  padding: 0 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.95rem;
+  transition: color 0.25s, border-color 0.25s, background 0.25s;
+}
+
+.sw-pestana:hover,
+.sw-pestana.is-active {
+  color: var(--text);
+  border-color: var(--accent-2);
+}
+
+.sw-pestana.is-active {
+  background: rgba(34, 211, 238, 0.1);
+}
+
+.sw-vitrina-pista {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.sw-vitrina .software-showcase {
+  margin-top: 0;
+}
+
+.sw-vitrina .software-showcase > * {
+  min-width: 0;
+}
+
+.sw-vitrina.is-lista .software-showcase {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s var(--ease), visibility 0s 0.5s;
+}
+
+.sw-vitrina.is-lista .software-showcase.is-active {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.5s var(--ease);
+}
+
+.software-showcase--vendamos {
+  background:
+    radial-gradient(120% 140% at 100% 0%, rgba(0, 179, 126, 0.16), transparent 55%),
+    var(--surface);
+}
+
+/* Celular con una captura real de la app */
+.software-showcase-shot .sw-phone--foto {
+  aspect-ratio: 9 / 20;
+  overflow: hidden;
+}
+
+.sw-phone--foto img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12% / 5.5%;
+}
+
+/* En pantallas chicas el celular taparía este aviso */
+@media (max-width: 640px) {
+  .software-showcase--vendamos .sw-float--need {
+    display: none;
+  }
+}
+
+.sw-nota {
+  text-align: center;
+}
+
 /* Escena de producto: captura en una ventana con brillo y tarjetas flotantes */
 .sw-stage {
   position: relative;
@@ -2585,6 +2691,12 @@ body.nav-open .site-header {
     radial-gradient(40% 50% at 80% 75%, rgba(34, 211, 238, 0.28), transparent 70%),
     radial-gradient(30% 35% at 85% 15%, rgba(74, 222, 128, 0.16), transparent 70%);
   filter: blur(12px);
+}
+
+.software-showcase--vendamos .sw-stage::before {
+  background:
+    radial-gradient(45% 55% at 25% 30%, rgba(0, 179, 126, 0.35), transparent 70%),
+    radial-gradient(40% 50% at 80% 75%, rgba(74, 222, 128, 0.22), transparent 70%);
 }
 
 .sw-window {

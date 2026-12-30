@@ -718,5 +718,58 @@ document.addEventListener("DOMContentLoaded", function () {
     renderSkill();
   }
 
+  // Vitrina «Mi software»: un producto a la vez. Pasa sola cada 8 s hasta que alguien la usa; se
+  // detiene con el mouse encima, con el foco dentro, fuera de pantalla o con movimiento reducido.
+  const vitrina = $(".sw-vitrina");
+  if (vitrina) {
+    const productos = $$(".software-showcase", vitrina);
+    const pestanas = $$(".sw-pestana", vitrina);
+    const pista = $(".sw-vitrina-pista", vitrina);
+    let actual = 0;
+    let usada = reduceMotion;
+    let encima = false;
+    let visible = false;
+    const mostrar = (i) => {
+      actual = (i + productos.length) % productos.length;
+      productos.forEach((p, k) => {
+        p.classList.toggle("is-active", k === actual);
+        p.inert = k !== actual;
+      });
+      pestanas.forEach((p, k) => {
+        p.classList.toggle("is-active", k === actual);
+        p.setAttribute("aria-current", String(k === actual));
+      });
+    };
+    const elegir = (i) => {
+      usada = true;
+      mostrar(i);
+    };
+    vitrina.classList.add("is-lista");
+    $(".sw-vitrina-nav", vitrina).hidden = false;
+    mostrar(0);
+    pestanas.forEach((p, k) => p.addEventListener("click", () => elegir(k)));
+    $$(".sw-flecha", vitrina).forEach((b) =>
+      b.addEventListener("click", () => elegir(actual + Number(b.dataset.dir)))
+    );
+    vitrina.addEventListener("mouseenter", () => (encima = true));
+    vitrina.addEventListener("mouseleave", () => (encima = false));
+    let inicio = null;
+    pista.addEventListener("touchstart", (e) => (inicio = e.touches[0]), { passive: true });
+    pista.addEventListener("touchend", (e) => {
+      if (!inicio) return;
+      const dx = e.changedTouches[0].clientX - inicio.clientX;
+      const dy = e.changedTouches[0].clientY - inicio.clientY;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) elegir(actual + (dx < 0 ? 1 : -1));
+      inicio = null;
+    });
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(([e]) => (visible = e.isIntersecting), { threshold: 0.4 }).observe(vitrina);
+    }
+    setInterval(() => {
+      if (usada || encima || !visible || document.hidden || vitrina.contains(document.activeElement)) return;
+      mostrar(actual + 1);
+    }, 8000);
+  }
+
   if (initial === "en") applyLanguage("en", { save: false });
 });
