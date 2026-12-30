@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-en="agent-hub privacy policy | Alex Arce">Política de privacidad de agent-hub | Alex Arce</title>
-    <meta name="description" content="Qué datos usa agent-hub, dónde quedan y qué sale de tu PC." data-en-content="What data agent-hub uses, where it stays and what leaves your PC.">
+    <title data-en="AgentHub privacy policy | Alex Arce">Política de privacidad de AgentHub | Alex Arce</title>
+    <meta name="description" content="Qué datos usa AgentHub, dónde quedan y qué sale de tu PC." data-en-content="What data AgentHub uses, where it stays and what leaves your PC.">
     <link rel="canonical" href="https://alexarce.dev/software/agent-hub/privacidad/">
     <link rel="alternate" hreflang="es" href="https://alexarce.dev/software/agent-hub/privacidad/">
     <link rel="alternate" hreflang="en" href="https://alexarce.dev/software/agent-hub/privacidad/?lang=en">
@@ -14,7 +14,7 @@
     <link rel="icon" href="/marca/favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="/marca/apple-touch-icon.png">
     <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/css/style.css?v=20261207">
+    <link rel="stylesheet" href="/css/style.css?v=20261230">
     <script>document.documentElement.classList.add("js");</script>
     <style>
         .politica { max-width: 760px; line-height: 1.7; }
@@ -47,7 +47,7 @@
             <span class="brand-name">alexarce<span>.dev</span></span>
         </a>
         <div class="sw-nav-links">
-            <a class="sw-back" href="/software/agent-hub/"><svg class="icon"><use href="#i-arrow"/></svg> agent-hub</a>
+            <a class="sw-back" href="/software/agent-hub/"><svg class="icon"><use href="#i-arrow"/></svg> AgentHub</a>
             <div class="lang-switch" role="group" aria-label="Idioma" data-en-aria-label="Language">
                 <button type="button" data-lang="es" aria-pressed="true" aria-label="ES, español" lang="es">ES</button>
                 <button type="button" data-lang="en" aria-pressed="false" aria-label="EN, English" lang="en">EN</button>
@@ -59,15 +59,15 @@
 <main id="main">
     <section class="section">
         <div class="container politica">
-            <p class="section-kicker">agent-hub</p>
-            <h1 data-en="agent-hub privacy policy">Política de privacidad de agent-hub</h1>
+            <p class="section-kicker">AgentHub</p>
+            <h1 data-en="AgentHub privacy policy">Política de privacidad de AgentHub</h1>
             <p class="fecha" data-en="Last updated: December 7, 2026.">Última actualización: 7 de diciembre de 2026.</p>
 
-            <p data-en="agent-hub is a desktop app for Windows that shows what your AI coding agents (such as Claude Code) are doing on your computer. It is made by Alex Arce Suarez, in Santiago, Chile. This policy applies only to agent-hub (not to the rest of alexarce.dev) and explains what data the app uses, where it stays and what leaves your PC.">agent-hub es una app de escritorio para Windows que muestra lo que hacen tus agentes de IA de programación (como Claude Code) en tu computador. La hace Alex Arce Suarez, en Santiago, Chile. Esta política aplica solo a agent-hub (no al resto de alexarce.dev) y explica qué datos usa la app, dónde quedan y qué sale de tu PC.</p>
+            <p data-en="AgentHub is a desktop app for Windows that shows what your AI coding agents (such as Claude Code) are doing on your computer. It is made by Alex Arce Suarez, in Santiago, Chile. This policy applies only to AgentHub (not to the rest of alexarce.dev) and explains what data the app uses, where it stays and what leaves your PC.">AgentHub es una app de escritorio para Windows que muestra lo que hacen tus agentes de IA de programación (como Claude Code) en tu computador. La hace Alex Arce Suarez, en Santiago, Chile. Esta política aplica solo a AgentHub (no al resto de alexarce.dev) y explica qué datos usa la app, dónde quedan y qué sale de tu PC.</p>
 
             <h2 data-en="The short version">En corto</h2>
             <ul>
-                <li data-en="agent-hub has no server and no account. We do not collect, receive or sell any of your data.">agent-hub no tiene servidor ni cuenta. No recolectamos, recibimos ni vendemos ninguno de tus datos.</li>
+                <li data-en="AgentHub has no server and no account. We do not collect, receive or sell any of your data.">AgentHub no tiene servidor ni cuenta. No recolectamos, recibimos ni vendemos ninguno de tus datos.</li>
                 <li data-en="There is no analytics, telemetry or advertising.">No hay analítica, telemetría ni publicidad.</li>
                 <li data-en="What the app reads stays on your PC. Only what is described under «What leaves your PC» goes out, and most of it only if you turn it on.">Lo que la app lee queda en tu PC. Solo sale lo que se describe en «Qué sale de tu PC», y casi todo solo si lo activas.</li>
             </ul>
@@ -82,15 +82,15 @@
             <p data-en="What the app keeps (the events, among others) is stored in the .agent-hub folder of your Windows user and is not deleted automatically. The app's local service only listens on your own PC (127.0.0.1) and asks for a random key created each time it starts.">Lo que la app guarda (los eventos, entre otras cosas) queda en la carpeta .agent-hub de tu usuario de Windows y no se borra solo. El servicio local de la app solo escucha en tu propio PC (127.0.0.1) y pide una clave aleatoria que se crea cada vez que arranca.</p>
 
             <h2 data-en="Changes to your configuration">Cambios en tu configuración</h2>
-            <p data-en="When you click «Connect», agent-hub adds its hooks and status line to your Claude Code user configuration (~/.claude/settings.json) and first keeps a backup (settings.json.agent-hub.bak, next to it). «Undo connection» leaves the configuration as it was. If you uninstall the Microsoft Store version without undoing the connection, and that version made it, the hook undoes it by itself in a later Claude Code session, at least an hour after uninstalling.">Cuando pulsas «Conectar», agent-hub agrega sus hooks y su línea de estado a tu configuración de usuario de Claude Code (~/.claude/settings.json) y guarda antes una copia (settings.json.agent-hub.bak, al lado). «Deshacer conexión» deja la configuración como estaba. Si desinstalas la versión de la Microsoft Store sin deshacer la conexión, y fue esa versión la que conectó, el hook la deshace solo en una sesión posterior de Claude Code, al menos una hora después de desinstalar.</p>
+            <p data-en="When you click «Connect», AgentHub adds its hooks and status line to your Claude Code user configuration (~/.claude/settings.json) and first keeps a backup (settings.json.agent-hub.bak, next to it). «Undo connection» leaves the configuration as it was. If you uninstall the Microsoft Store version without undoing the connection, and that version made it, the hook undoes it by itself in a later Claude Code session, at least an hour after uninstalling.">Cuando pulsas «Conectar», AgentHub agrega sus hooks y su línea de estado a tu configuración de usuario de Claude Code (~/.claude/settings.json) y guarda antes una copia (settings.json.agent-hub.bak, al lado). «Deshacer conexión» deja la configuración como estaba. Si desinstalas la versión de la Microsoft Store sin deshacer la conexión, y fue esa versión la que conectó, el hook la deshace solo en una sesión posterior de Claude Code, al menos una hora después de desinstalar.</p>
 
             <h2 data-en="What leaves your PC">Qué sale de tu PC</h2>
             <ul>
                 <li data-en="Updates (installer version only): when it opens, and then every few hours, the app asks GitHub Releases if there is a new version. It sends nothing about you beyond what any download does (your IP address). The Microsoft Store version is updated by the Store.">Actualizaciones (solo la versión del instalador): al abrirse, y después cada unas horas, la app pregunta a GitHub Releases si hay una versión nueva. No envía nada tuyo más allá de lo que implica cualquier descarga (tu dirección IP). La versión de la Microsoft Store la actualiza la Store.</li>
-                <li data-en="GitHub (only if you turn it on): if you connect a GitHub project to see your tasks in «Flow», the app uses the session of your own GitHub CLI (gh) to read that project from GitHub. The token stays in memory and agent-hub never stores it.">GitHub (solo si lo activas): si conectas un proyecto de GitHub para ver tus tareas en «Flujo», la app usa la sesión de tu propio GitHub CLI (gh) para leer ese proyecto desde GitHub. El token queda en memoria y agent-hub nunca lo guarda.</li>
+                <li data-en="GitHub (only if you turn it on): if you connect a GitHub project to see your tasks in «Flow», the app uses the session of your own GitHub CLI (gh) to read that project from GitHub. The token stays in memory and AgentHub never stores it.">GitHub (solo si lo activas): si conectas un proyecto de GitHub para ver tus tareas en «Flujo», la app usa la sesión de tu propio GitHub CLI (gh) para leer ese proyecto desde GitHub. El token queda en memoria y AgentHub nunca lo guarda.</li>
                 <li data-en="Phone notifications (only if you turn them on): the notices go through ntfy.sh, a third-party service with its own privacy policy, or through the ntfy server you choose. In general they only say «needs you» or «finished». With «Away mode» they also carry short texts from your session: the summary of each permission (for example the command or the file) and Claude's questions with their options, which are shown by default (you can turn this off with «Show questions on the phone»), and your answers come back the same way. These messages are not end-to-end encrypted: whoever runs the server can see them and keeps them for a few hours, and anyone who knows your topic can read them, so the topic is secret and you can change it. While «Away mode» is on, the app keeps a connection open to the server to receive your answers.">Avisos al celular (solo si los activas): los avisos pasan por ntfy.sh, un servicio de terceros con su propia política de privacidad, o por el servidor de ntfy que elijas. En general solo dicen «te necesita» o «terminó». Con «Modo lejos» llevan además textos cortos de tu sesión: el resumen de cada permiso (por ejemplo el comando o el archivo) y las preguntas de Claude con sus opciones, que se muestran por defecto (puedes apagarlo con «Mostrar las preguntas en el celular»), y tus respuestas vuelven por el mismo camino. Estos mensajes no van cifrados de extremo a extremo: quien opera el servidor puede verlos y los guarda unas horas, y quien conozca tu tema puede leerlos, por eso el tema es secreto y puedes cambiarlo. Mientras «Modo lejos» está activo, la app mantiene una conexión abierta con el servidor para recibir tus respuestas.</li>
             </ul>
-            <p data-en="Apart from those short texts in «Away mode», agent-hub does not send your code or your conversations with the agents anywhere. Claude Code itself talks to Anthropic as usual; that is governed by Anthropic's own policies.">Fuera de esos textos cortos de «Modo lejos», agent-hub no envía tu código ni tus conversaciones con los agentes a ningún lado. Claude Code se comunica con Anthropic como siempre; eso se rige por las políticas de Anthropic.</p>
+            <p data-en="Apart from those short texts in «Away mode», AgentHub does not send your code or your conversations with the agents anywhere. Claude Code itself talks to Anthropic as usual; that is governed by Anthropic's own policies.">Fuera de esos textos cortos de «Modo lejos», AgentHub no envía tu código ni tus conversaciones con los agentes a ningún lado. Claude Code se comunica con Anthropic como siempre; eso se rige por las políticas de Anthropic.</p>
 
             <h2 data-en="Deleting your data">Borrar tus datos</h2>
             <p data-en="Use «Undo connection» in Settings and uninstall the app. Then delete:">Usa «Deshacer conexión» en Configuración y desinstala la app. Después borra:</p>
@@ -102,7 +102,7 @@
             <p data-en="The phone notices that went through ntfy are deleted from its server after a few hours. Nothing else remains, because nothing was sent to us.">Los avisos al celular que pasaron por ntfy se borran de su servidor a las pocas horas. No queda nada más, porque nada se nos envió.</p>
 
             <h2 data-en="Children">Menores de edad</h2>
-            <p data-en="agent-hub is a tool for software developers and is not aimed at children.">agent-hub es una herramienta para desarrolladores de software y no está dirigida a menores.</p>
+            <p data-en="AgentHub is a tool for software developers and is not aimed at children.">AgentHub es una herramienta para desarrolladores de software y no está dirigida a menores.</p>
 
             <h2 data-en="Changes and contact">Cambios y contacto</h2>
             <p data-en="If this policy changes, the new version will be published on this page with its date. For questions, write to arcealex257@gmail.com.">Si esta política cambia, la nueva versión se publicará en esta página con su fecha. Para consultas, escribe a arcealex257@gmail.com.</p>
@@ -117,6 +117,6 @@
     </div>
 </footer>
 
-<script src="/js/software.js?v=20261207"></script>
+<script src="/js/software.js?v=20261230"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@
 
 ## Qué incluye
 
-- **Mi software**: vitrina de agent-hub bajo «Sobre mí», con su página de producto en `software/agent-hub/` (descarga y guía de inicio).
+- **Mi software**: carrusel con AgentHub (antes agent-hub) y Vendamos bajo «Sobre mí». AgentHub tiene su página de producto en `software/agent-hub/` (descarga y guía de inicio).
 - **Servicios**: desarrollo web a medida, AgTech, IA generativa y automatización de procesos.
 - **Experiencia** en línea de tiempo, con acceso directo al detalle de cada proyecto.
 - **Referencias** de jefaturas; con dos o más, los testimonios se desplazan en bucle.

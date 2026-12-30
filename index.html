@@ -45,7 +45,7 @@
     <!-- Fuentes alojadas en el sitio: se precarga la principal -->
     <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20261207">
+    <link rel="stylesheet" href="css/style.css?v=20261230">
     <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -170,19 +170,29 @@
             <ul class="stats reveal">
                 <li><strong>6+</strong><span data-en="Years building software">Años creando software</span></li>
                 <li><strong>5</strong><span data-en="Companies and organizations">Empresas y organizaciones</span></li>
-                <li><strong>8</strong><span data-en="Featured projects">Proyectos destacados</span></li>
+                <li><strong>9</strong><span data-en="Featured projects">Proyectos destacados</span></li>
                 <li><strong data-en="AI">IA</strong><span data-en="Master's in progress · University of Valencia">Máster en curso · Universidad de Valencia</span></li>
             </ul>
         </div>
 
         <!-- Software propio: vitrina que lleva a la página de cada producto -->
         <div class="container">
-            <article class="software-showcase reveal" aria-labelledby="sw-agent-hub">
-                <div class="software-showcase-text">
+            <div class="sw-vitrina reveal" role="region" aria-label="Mi software" data-en-aria-label="My software">
+                <div class="sw-vitrina-top">
                     <p class="section-kicker" data-en="My software">Mi software</p>
+                    <div class="sw-vitrina-nav" hidden>
+                        <button type="button" class="sw-flecha" data-dir="-1" aria-label="Software anterior" data-en-aria-label="Previous software"><svg class="icon"><use href="#i-arrow"/></svg></button>
+                        <button type="button" class="sw-pestana is-active" aria-controls="vitrina-agent-hub" aria-current="true">AgentHub</button>
+                        <button type="button" class="sw-pestana" aria-controls="vitrina-vendamos" aria-current="false">Vendamos</button>
+                        <button type="button" class="sw-flecha" data-dir="1" aria-label="Software siguiente" data-en-aria-label="Next software"><svg class="icon"><use href="#i-arrow"/></svg></button>
+                    </div>
+                </div>
+                <div class="sw-vitrina-pista">
+            <article class="software-showcase is-active" id="vitrina-agent-hub" aria-labelledby="sw-agent-hub">
+                <div class="software-showcase-text">
                     <div class="software-title">
                         <img src="img/software/agent-hub/logo.svg" alt="" width="56" height="56" loading="lazy">
-                        <h3 id="sw-agent-hub">agent-hub</h3>
+                        <h3 id="sw-agent-hub">AgentHub</h3>
                     </div>
                     <p data-en="A desktop control center for your AI coding agents on Windows. See what each of your AI agents is doing, know when one needs you and how much of your plan they use, all from one place.">Un centro de control de escritorio para tus agentes de IA en Windows. Ve en qué está cada agente de tu IA, cuándo te necesita y cuánto usa de tu plan, todo desde un solo lugar.</p>
                     <ul class="chips">
@@ -195,8 +205,8 @@
                 <a class="software-showcase-shot" href="software/agent-hub/" tabindex="-1" aria-hidden="true">
                 <div class="sw-stage">
                     <div class="sw-window">
-                        <div class="sw-window-bar" aria-hidden="true"><i></i><i></i><i></i><span>agent-hub</span></div>
-                        <img src="img/software/agent-hub/agentes-1180.webp" srcset="img/software/agent-hub/agentes-1180.webp 1180w, img/software/agent-hub/agentes.webp 2360w" sizes="(max-width: 860px) 100vw, 560px" alt="" width="2360" height="1320" loading="lazy">
+                        <div class="sw-window-bar" aria-hidden="true"><i></i><i></i><i></i><span>AgentHub</span></div>
+                        <img src="img/software/agent-hub/agentes-1180.webp?v=2" srcset="img/software/agent-hub/agentes-1180.webp?v=2 1180w, img/software/agent-hub/agentes.webp?v=2 2360w" sizes="(max-width: 860px) 100vw, 560px" alt="" width="2360" height="1320" loading="lazy">
                     </div>
                     <div class="sw-float sw-float--need" aria-hidden="true">
                         <span class="sw-dot sw-dot--naranja"></span>
@@ -228,6 +238,43 @@
                 </div>
                 </a>
             </article>
+            <article class="software-showcase software-showcase--vendamos" id="vitrina-vendamos" aria-labelledby="sw-vendamos">
+                <div class="software-showcase-text">
+                    <div class="software-title">
+                        <img src="img/software/vendamos/logo.webp" alt="" width="56" height="56" loading="lazy">
+                        <h3 id="sw-vendamos">Vendamos</h3>
+                    </div>
+                    <p data-en="A Chilean platform to create and run online stores with no sales commission. Take payments with Webpay or Mercado Pago, ship your orders and manage everything from the web or from the Vendamos mobile app.">Una plataforma chilena para crear y administrar tiendas online sin comisión por venta. Cobra con Webpay o Mercado Pago, despacha tus pedidos y maneja todo desde la web o desde la app móvil Vendamos.</p>
+                    <ul class="chips">
+                        <li>Web</li><li data-en="Android app">App Android</li><li>Next.js</li><li>TypeScript</li><li>React Native</li><li>Expo</li><li>MariaDB</li>
+                    </ul>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="https://vendamos.cl" target="_blank" rel="noopener"><span data-en="Visit vendamos.cl">Visitar vendamos.cl</span> <svg class="icon"><use href="#i-external"/></svg></a>
+                        <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=cl.vendamos.app" target="_blank" rel="noopener"><span data-en="App on Google Play">App en Google Play</span> <svg class="icon"><use href="#i-external"/></svg></a>
+                    </div>
+                </div>
+                <a class="software-showcase-shot" href="https://vendamos.cl" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+                <div class="sw-stage">
+                    <div class="sw-window">
+                        <div class="sw-window-bar"><i></i><i></i><i></i><span>vendamos.cl</span></div>
+                        <img src="img/software/vendamos/inicio-1180.webp" srcset="img/software/vendamos/inicio-1180.webp 1180w, img/software/vendamos/inicio.webp 2360w" sizes="(max-width: 860px) 100vw, 560px" alt="" width="2360" height="1320" loading="lazy">
+                    </div>
+                    <div class="sw-float sw-float--need">
+                        <span class="sw-dot sw-dot--verde"></span>
+                        <span><strong data-en="New sale · $47,980">Nueva venta · $47.980</strong><small data-en="Paid with Webpay">Pagada con Webpay</small></span>
+                    </div>
+                    <div class="sw-float sw-float--done">
+                        <span class="sw-dot sw-dot--verde"></span>
+                        <span><strong data-en="Order shipped">Pedido enviado</strong><small data-en="With customer tracking">Con seguimiento al cliente</small></span>
+                    </div>
+                    <div class="sw-phone sw-phone--foto">
+                        <img src="img/software/vendamos/app-productos.webp" alt="" width="540" height="1200" loading="lazy">
+                    </div>
+                </div>
+                </a>
+            </article>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -577,6 +624,41 @@
                     </div>
                 </article>
 
+                <!-- Vendamos -->
+                <article class="project-card reveal" id="p-vendamos" data-tags="personal web movil">
+                    <button type="button" class="project-open" aria-haspopup="dialog">
+                        <span class="project-thumb"><img src="img/miniaturas/Vendamos/Vendamos-portada.webp" alt="" loading="lazy"></span>
+                        <span class="project-body">
+                            <span class="project-meta" data-en="Personal · Founder">Personal · Fundador</span>
+                            <span class="project-title">Vendamos</span>
+                            <span class="project-summary" data-en="Chilean platform to create online stores with no sales commission, with its own Android app for merchants.">Plataforma chilena para crear tiendas online sin comisión por venta, con app Android propia para comerciantes.</span>
+                            <span class="chips"><span>Next.js</span><span>TypeScript</span><span>React Native</span><span>MariaDB</span></span>
+                            <span class="project-more"><span data-en="View project">Ver proyecto</span> <svg class="icon"><use href="#i-arrow"/></svg></span>
+                        </span>
+                    </button>
+                    <div class="project-detail" hidden>
+                        <div class="detail-media">
+                            <img src="img/Proyectos%20personales/Vendamos/Vendamos1.jpg" data-thumb="img/miniaturas/Vendamos/Vendamos1.webp" alt="Vendamos, página de inicio" data-en-alt="Vendamos, home page" loading="lazy">
+                            <img src="img/Proyectos%20personales/Vendamos/Vendamos4.jpg" data-thumb="img/miniaturas/Vendamos/Vendamos4.webp" alt="App móvil Vendamos: productos, stock e inicio" data-en-alt="Vendamos mobile app: products, stock and home" loading="lazy">
+                            <img src="img/Proyectos%20personales/Vendamos/Vendamos2.jpg" data-thumb="img/miniaturas/Vendamos/Vendamos2.webp" alt="Vendamos, productos en el panel de la tienda" data-en-alt="Vendamos, products in the store panel" loading="lazy">
+                            <img src="img/Proyectos%20personales/Vendamos/Vendamos3.jpg" data-thumb="img/miniaturas/Vendamos/Vendamos3.webp" alt="Vendamos, métricas de ventas con datos de ejemplo" data-en-alt="Vendamos, sales metrics with sample data" loading="lazy">
+                        </div>
+                        <div class="detail-body">
+                            <p class="project-meta" data-en="Founder · Personal project">Fundador · Proyecto personal</p>
+                            <h3>Vendamos</h3>
+                            <p data-en="A platform for creating and running online stores in Chile, with a fixed price in pesos and no sales commission. It includes the store, the admin panel and a mobile app for merchants.">Plataforma para crear y administrar tiendas online en Chile, con precio fijo en pesos y sin comisión por venta. Incluye la tienda, el panel de administración y una app móvil para comerciantes.</p>
+                            <ul>
+                                <li data-en="Payments with Webpay, Mercado Pago and bank transfer, and shipping with Blue Express and tracking.">Pagos con Webpay, Mercado Pago y transferencia, y despachos por Blue Express con seguimiento.</li>
+                                <li data-en="Vendamos app on Google Play: orders, products, stock with a barcode scanner and an instant notification for every sale.">App Vendamos en Google Play: pedidos, productos, stock con escáner de códigos de barras y un aviso al instante por cada venta.</li>
+                                <li data-en="Stock synced with Mercado Libre and sales on Falabella, Ripley and Paris.">Stock sincronizado con Mercado Libre y venta en Falabella, Ripley y Paris.</li>
+                                <li data-en="Two add-on products: Atiende, a customer service chat, and Resérvame, for online bookings.">Dos productos que se suman a la tienda: Atiende, un chat de atención, y Resérvame, para reservar horas en línea.</li>
+                            </ul>
+                            <ul class="chips"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>MariaDB</li><li>Drizzle ORM</li><li>Better Auth</li><li>React Native</li><li>Expo</li><li>Firebase Cloud Messaging</li><li>Webpay</li><li>Mercado Pago</li><li>Hostinger</li></ul>
+                            <p class="detail-links"><a class="btn btn-primary btn-sm" href="https://vendamos.cl" target="_blank" rel="noopener"><span data-en="Visit website">Visitar sitio</span> <svg class="icon"><use href="#i-external"/></svg></a> <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=cl.vendamos.app" target="_blank" rel="noopener"><span data-en="App on Google Play">App en Google Play</span> <svg class="icon"><use href="#i-external"/></svg></a></p>
+                        </div>
+                    </div>
+                </article>
+
                 <!-- Arca de Mendel -->
                 <article class="project-card reveal" data-tags="personal web">
                     <button type="button" class="project-open" aria-haspopup="dialog">
@@ -848,7 +930,7 @@
     </div>
 </dialog>
 
-<script src="js/main.js?v=20261101"></script>
+<script src="js/main.js?v=20261230"></script>
 <!-- Cloudflare Web Analytics: estadísticas de visitas sin cookies -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "0e3a5a4b0ed7461baea2fc8b184cf753"}'></script>
 <!-- End Cloudflare Web Analytics -->
